@@ -1,0 +1,105 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f7fb;
+}
+
+/* Navigation */
+header {
+    background-color: #173b72;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ffcc66;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #dce9ff;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #173b72;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #444;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #1769e0;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Jobs Section */
+.jobs-section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.jobs-section h2 {
+    color: #173b72;
+    margin-bottom: 30px;
+}
+
+#jobs-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.job-card {
+    background-color: white;
+    width: 300px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000015;
+    text-align: left;
+}
+
+.job-card h3 {
+    color: #173b72;
+    margin-bottom: 15px;
+}
+
+.job-card p {
+    margin: 12px 0;
+}
+
+.job-card button {
+    background-color: #1769e0;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}

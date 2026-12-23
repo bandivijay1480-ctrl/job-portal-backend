@@ -20,11 +20,9 @@ public class SecurityConfig {
 
         http
             .csrf(csrf -> csrf.disable())
-
             .cors(cors -> cors.configurationSource(
                 corsConfigurationSource()
             ))
-
             .authorizeHttpRequests(auth -> auth
                 .anyRequest().permitAll()
             );
@@ -39,7 +37,8 @@ public class SecurityConfig {
 
         config.setAllowedOrigins(List.of(
             "http://localhost:5173",
-            "http://localhost:5500"
+            "http://localhost:5500",
+            "https://vijayjobportal.netlify.app"
         ));
 
         config.setAllowedMethods(List.of(

@@ -78,3 +78,41 @@ GitHub: https://github.com/bandivijay1480-ctrl
 ### Job Portal Homepage
 
 ![Job Portal Homepage](screenshots/homepage.png)
+
+
+## ⚙️ Backend Architecture
+
+The application follows a layered architecture:
+
+- **Controller Layer:** Handles incoming HTTP requests.
+- **Service Layer:** Implements business logic.
+- **Repository Layer:** Communicates with the database.
+- **Entity Layer:** Represents database tables using JPA.
+
+## 🔌 Backend API
+
+| HTTP Method | Endpoint | Description |
+|---|---|---|
+| GET | `/jobs` | Retrieve all available jobs |
+
+## 🗄️ Database
+
+MySQL is used to store job-related information.
+
+Job entity fields:
+- ID
+- Title
+- Description
+- Company
+- Salary
+- Skills
+
+## 🔄 Application Workflow
+
+1. User opens the Job Portal website.
+2. JavaScript requests job information from the Spring Boot backend.
+3. Backend retrieves job information from MySQL.
+4. REST API returns JSON data.
+5. JavaScript displays job cards on the website.
+
+

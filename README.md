@@ -71,3 +71,10 @@ MySQL Database
 Java Full Stack Developer
 
 GitHub: https://github.com/bandivijay1480-ctrl
+
+
+## 📸 Application Screenshots
+
+### Job Portal Homepage
+
+![Job Portal Homepage](screenshots/homepage.png)

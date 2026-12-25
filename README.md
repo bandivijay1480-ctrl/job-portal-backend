@@ -77,4 +77,4 @@ GitHub: https://github.com/bandivijay1480-ctrl
 
 ### Job Portal Homepage
 
-![Job Portal Homepage](Screenshots/homepage.png)
+![Job Portal Homepage](screenshots/homepage.png)
